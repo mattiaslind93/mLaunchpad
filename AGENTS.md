@@ -31,13 +31,15 @@ Läs `~/dev/standards/MACHINES.md` för att välja dator.
 
 Läs `~/dev/standards/MATTIAS.md` innan du frågar Mattias något. Små tekniska beslut tar teamet självt.
 
-## Rensning av byggen
+## Rensning av byggen och arbetsfiler
 
-Efter varje leverans, och innan något rapporteras som klart, tar agenten bort egna byggen, testbyggen, worktrees, dubblettbackuper och cacher. Behåll bara den senaste installerade och verifierade appen och en backup av förra appen.
+Gäller på alla maskiner: Macen, Bazzite, Coders box och alla framtida maskiner.
+
+Efter varje jobb, och innan något rapporteras som klart, tar agenten bort egna byggen, testbyggen, tillfälliga arbetsmappar, repo-kopior, worktrees, testdata, testkörningar, VM-overlays, loggar, nattkörningsmappar, dubblettbackuper och cacher. Behåll bara den senaste installerade och verifierade appen och en backup av förra appen.
 
 Radera aldrig den gamla appen innan den nya är verifierad och installerad.
 
-Om Macen eller Bazzite har mindre än 50 GB ledigt ska agenten rensa innan ett nytt bygge startas. Kolla med `df`.
+Om en maskin har mindre än 50 GB ledigt ska agenten rensa innan ett nytt bygge startas. Kolla med `df`.
 
 Radera aldrig:
 
@@ -52,7 +54,7 @@ Osäkra saker över 2 GB listas i stället för att raderas. Inga breda wildcard
 
 Logga vad som raderades och hur mycket plats som frigjordes.
 
-Det här är ett uttryckligt ja från Mattias (2026-11-28 och 2026-11-30) för att radera gamla lokala build-artefakter, dubbletter och överflödiga cacher. Det gäller inte remote-brancher, releaser, taggar eller publicerade filer. För all annan radering gäller fortfarande att destruktiva steg visas först.
+Det här är ett uttryckligt ja från Mattias (2026-11-28 och 2026-11-30) för att radera gamla lokala build-artefakter, dubbletter, tillfälliga arbetsfiler och överflödiga cacher. Det gäller inte remote-brancher, releaser, taggar eller publicerade filer. För all annan radering gäller fortfarande att destruktiva steg visas först.
 
 ## T3 Code och dev-watch
 
@@ -92,7 +94,7 @@ Om samma ansats får upprepade fixar: stanna, skissa det enklaste från målet, 
 
 ## Destruktiva steg visas först
 
-Innan du raderar, skriver över, force-pushar eller gör reset: visa vad som går förlorat och vänta på ja. Om du råkar förstöra något, säg det i nästa meddelande. Undantag: rensning av byggen, se "Rensning av byggen".
+Innan du raderar, skriver över, force-pushar eller gör reset: visa vad som går förlorat och vänta på ja. Om du råkar förstöra något, säg det i nästa meddelande. Undantag: rensning av byggen och arbetsfiler, se "Rensning av byggen och arbetsfiler".
 
 ## Skriv vanligt
 

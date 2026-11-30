@@ -1,17 +1,19 @@
 ---
-description: Rensning av byggen och pekare till de globala arbetsreglerna
+description: Rensning av byggen och arbetsfiler, och pekare till de globala arbetsreglerna
 alwaysApply: true
 ---
 
 Läs och följ de globala arbetsreglerna i `~/dev/standards/global/AGENTS-global.md` och `~/dev/AGENTS.md`. I ett projekt gäller också rotens `AGENTS.md`.
 
-## Rensning av byggen
+## Rensning av byggen och arbetsfiler
 
-Efter varje leverans, och innan något rapporteras som klart, tar agenten bort egna byggen, testbyggen, worktrees, dubblettbackuper och cacher. Behåll bara den senaste installerade och verifierade appen och en backup av förra appen.
+Gäller på alla maskiner: Macen, Bazzite, Coders box och alla framtida maskiner.
+
+Efter varje jobb, och innan något rapporteras som klart, tar agenten bort egna byggen, testbyggen, tillfälliga arbetsmappar, repo-kopior, worktrees, testdata, testkörningar, VM-overlays, loggar, nattkörningsmappar, dubblettbackuper och cacher. Behåll bara den senaste installerade och verifierade appen och en backup av förra appen.
 
 Radera aldrig den gamla appen innan den nya är verifierad och installerad.
 
-Om Macen eller Bazzite har mindre än 50 GB ledigt ska agenten rensa innan ett nytt bygge startas. Kolla med `df`.
+Om en maskin har mindre än 50 GB ledigt ska agenten rensa innan ett nytt bygge startas. Kolla med `df`.
 
 Radera aldrig:
 
@@ -26,4 +28,4 @@ Osäkra saker över 2 GB listas i stället för att raderas. Inga breda wildcard
 
 Logga vad som raderades och hur mycket plats som frigjordes.
 
-Det här är ett uttryckligt ja från Mattias (2026-11-28 och 2026-11-30) för att radera gamla lokala build-artefakter, dubbletter och överflödiga cacher. Det gäller inte remote-brancher, releaser, taggar eller publicerade filer. För all annan radering gäller fortfarande att destruktiva steg visas först.
+Det här är ett uttryckligt ja från Mattias (2026-11-28 och 2026-11-30) för att radera gamla lokala build-artefakter, dubbletter, tillfälliga arbetsfiler och överflödiga cacher. Det gäller inte remote-brancher, releaser, taggar eller publicerade filer. För all annan radering gäller fortfarande att destruktiva steg visas först.
