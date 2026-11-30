@@ -141,3 +141,7 @@ Alternativt: Uppdatera `config.json` så att `jobs_path` och `system_path` anvä
 **Terminal öppnas inte:**
 - Appen försöker hitta: gnome-terminal, konsole, xfce4-terminal, xterm, kitty, alacritty
 - Installera en av dessa om ingen finns
+
+<!-- standards-managed:start -->
+Läs också `~/dev/AGENTS.md` och `~/dev/standards/global/AGENTS-global.md`.
+<!-- standards-managed:end -->

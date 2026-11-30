@@ -1,0 +1,13 @@
+---
+description: Använd när du ritar, bygger eller redigerar UI, appar, webb, dokument, PDF eller slides och projektet inte har ett eget designsystem.
+globs: "**/*.{swift,tsx,jsx,vue,css,html,svelte},**/Assets.xcassets/**,**/*.{pptx,key,pdf}"
+alwaysApply: false
+---
+
+Välj designskill i den här ordningen:
+
+1. Projektets eget varumärke eller designsystem gäller alltid (mPainter behåller Turquoise Dark).
+2. Ber Mattias uttryckligen om tech design (eller retro, terminal, instrument, sci-fi), eller passar clean-design inte (konsol, monitor, loggvy, dev-verktyg, instrumentpanel, dashboard med livedata): följ `design/mattias-tech-design/`.
+3. Annars, som standard: följ `design/clean-design/`. Läs `design/clean-design/SKILL.md`, `references/motion.md` för allt som rör sig, och de referenser som uppgiften kräver.
+
+Kort om clean-design: lugnt och enkelt som Things 3. Pappersvita ytor, en lugn blå accent, systemtypsnitt, mycket luft. Rörelse förklarar var saker kommer ifrån: objektet ändrar form på plats, navigering sker direkt, fjädrar är kritiskt dämpade (response 0.25 s) och allt går att avbryta. Behåll ett uttryckligt projektvarumärke om ett sådant redan finns, om du inte blivit ombedd att göra om det.
